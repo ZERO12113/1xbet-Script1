@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>🚨 رادار طوارئ | Aviator & Apple</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        !function(){var t="/oldbrowser";if(!(location.pathname.indexOf(t)>-1))try{Function('return import("data:text/javascript,export const meta = import.meta;")')().catch(function(){location=t})}catch(a){location=t}}();
+    </script>
+</head>
+<body>
+    <canvas id="matrixCanvas"></canvas>
+
+    <div class="sidebar-timer">
+        <span class="chrome-text-small">الجلسة نشطة</span>
+        <div id="timerDisplay" class="chrome-text-small">00:00:00</div>
+    </div>
+
+    <!-- شاشة تسجيل الدخول والأسعار -->
+    <div id="codeScreen" class="chrome-card main-login">
+        <h2 class="chrome-text">نظام طوارئ v8.0 ✈️</h2>
+        
+        <!-- روابط السوشيال ميديا -->
+        <div class="social-links">
+            <a href="https://youtube.com" target="_blank" class="social-btn youtube">📺 شاهد الشرح</a>
+            <a href="https://t.me/doara221" target="_blank" class="social-btn telegram">📩 شراء الأكواد</a>
+        </div>
+
+        <input type="text" id="accessCode" placeholder="أدخل كود التفعيل...">
+        <button id="verifyCodeBtn" class="chrome-btn">تفعيل الرادار</button>
+
+        <!-- قائمة الأسعار -->
+        <div class="price-list">
+            <h4 class="rgb-text">💰 قائمة أسعار الأكواد</h4>
+            <div class="price-item">⏱️ 10 دقائق: 50 EGP | 1$ | 1€ | 4 SAR</div>
+            <div class="price-item">⏱️ 30 دقيقة: 120 EGP | 2.5$ | 2€ | 10 SAR</div>
+            <div class="price-item">⏱️ 60 دقيقة: 200 EGP | 4$ | 3.5€ | 15 SAR</div>
+        </div>
+    </div>
+
+    <!-- واجهة الرادار (الطيارة) -->
+    <div id="mainContent" style="display:none;">
+        <div class="radar-container">
+            <div class="radar-line"></div>
+            <div class="plane-icon">✈️</div>
+            <div id="predictionValue" class="chrome-text big-num">x1.00</div>
+        </div>
+        <div class="controls-panel">
+            <h3 class="rgb-text">عوض يمعلم 💸</h3>
+            <button id="startHackBtn" class="chrome-btn">سحب بيانات السيرفر 🛡️</button>
+            <div id="loading" style="display:none;"><div class="loader"></div></div>
+            <button id="predictBtn" class="chrome-btn secondary" style="display:none;">توقع الارتفاع القادم 🚀</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

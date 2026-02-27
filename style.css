@@ -1,0 +1,32 @@
+body { margin: 0; background: #000; color: #fff; font-family: 'Segoe UI', Tahoma, sans-serif; overflow: hidden; display: flex; justify-content: center; align-items: center; height: 100vh; }
+#matrixCanvas { position: fixed; inset: 0; z-index: -1; opacity: 0.4; }
+
+.chrome-text {
+    background: linear-gradient(to bottom, #fff 0%, #888 50%, #fff 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 8px #f00); animation: rgb-glow 3s infinite; font-weight: bold;
+}
+@keyframes rgb-glow { 0% {filter:drop-shadow(0 0 5px #f00);} 50% {filter:drop-shadow(0 0 5px #0f0);} 100% {filter:drop-shadow(0 0 5px #00f);} }
+
+.chrome-card { background: rgba(0,0,0,0.95); border: 2px solid #fff; padding: 20px; border-radius: 20px; box-shadow: 0 0 25px #fff; width: 320px; text-align: center; }
+
+/* أزرار السوشيال ميديا */
+.social-links { display: flex; gap: 10px; margin-bottom: 15px; justify-content: center; }
+.social-btn { text-decoration: none; padding: 8px 12px; border-radius: 10px; font-size: 12px; font-weight: bold; color: #fff; border: 1px solid #fff; transition: 0.3s; }
+.youtube { background: #ff0000; box-shadow: 0 0 10px #f00; }
+.telegram { background: #0088cc; box-shadow: 0 0 10px #08c; }
+.social-btn:hover { transform: scale(1.1); filter: brightness(1.2); }
+
+/* قائمة الأسعار */
+.price-list { margin-top: 15px; border-top: 1px solid #444; padding-top: 10px; }
+.price-item { font-size: 11px; color: #ccc; margin-bottom: 5px; background: rgba(255,255,255,0.05); padding: 4px; border-radius: 5px; border-left: 2px solid #f00; }
+.rgb-text { font-size: 14px; animation: colorShift 1s infinite alternate; }
+@keyframes colorShift { from {color: #ff0;} to {color: #0ff;} }
+
+/* الرادار والأزرار */
+.chrome-btn { background: linear-gradient(#fff, #aaa, #fff, #555); color: #000; border: none; padding: 12px; font-weight: bold; border-radius: 20px; cursor: pointer; width: 100%; margin-top: 10px; box-shadow: 0 4px #222; }
+.radar-container { width: 220px; height: 220px; border: 2px solid #f00; border-radius: 50%; position: relative; margin: 0 auto 15px; background: radial-gradient(circle, #200 0%, #000 100%); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 20px #f00; }
+.radar-line { position: absolute; width: 50%; height: 2px; background: #f00; top: 50%; left: 50%; transform-origin: left; animation: rot 2s linear infinite; }
+@keyframes rot { from {transform: rotate(0deg);} to {transform: rotate(360deg);} }
+.big-num { position: absolute; font-size: 2.5rem !important; }
+.sidebar-timer { position: fixed; left: 0; top: 30%; background: rgba(255,0,0,0.2); border-right: 3px solid #f00; padding: 8px; border-radius: 0 10px 10px 0; }
